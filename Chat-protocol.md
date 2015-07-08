@@ -6,6 +6,7 @@
 * id={id клиента, полученное при регистрации}
 * text={текст сообщения}
 * date={дата отправки в формате  Qt::ISODate см.[QDateTime](http://doc.qt.io/qt-4.8/qdatetime.html#toString-2)}
+
 ### private message
 ### userpic
 ### server message
