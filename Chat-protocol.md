@@ -10,4 +10,4 @@
 ### private message
 ### userpic
 ### server message
-Доставка сообщения клиенту
+Доставка сообщения клиенту.
