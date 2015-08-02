@@ -1,32 +1,32 @@
 Описание протокола для чата.
-### registration
+### Registration
 Регистрация с целью получить user_id. Нужна при каждом коннекте, пока не будем сохранять пользователей на сервере.
 * type = register
 * name = {nickname}
 * addressee = " - "
 
-### registration response
+### Registration/disconnect response
 Ответ сервера на попытку регистрации/отключения. 
 * type = "msg"
 * name = "info message"
 * msg ="nickname connected/disconnect"
 * addressee = " - "
 
-### message
+### Message
 Отправка сообщения в общий чат.
 * type="msg"
 * name = {nickname}
 * text={текст сообщения}
 * addressee = " - "
 
-### private message
+### Private message
 Отправка приватного сообщения.
 * type="private"
 * name = {nickname}
 * text={текст сообщения}
 * addressee = {addressee nickname}
 
-### online_users
+### Update list online users
 Изменение списка онлайн пользователей происходит при отключении/подключении пользователя
 * type= "online_users"
 * name = "info message"
